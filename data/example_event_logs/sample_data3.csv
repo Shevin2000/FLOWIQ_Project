@@ -1,0 +1,26 @@
+case_id,activity,timestamp,resource,cost
+T001,Ticket Created,2/1/2024 9:05,Support Desk,20
+T001,Assign Agent,2/1/2024 9:20,Supervisor,15
+T001,Investigate Issue,2/1/2024 10:30,Agent A,50
+T001,Resolve Ticket,2/1/2024 14:45,Agent A,80
+T001,Close Ticket,2/1/2024 15:00,Support Desk,10
+,,,,
+T002,Ticket Created,2/2/2024 8:50,Support Desk,20
+T002,Assign Agent,2/2/2024 9:10,Supervisor,15
+T002,Investigate Issue,2/2/2024 10:00,Agent B,50
+T002,Escalate Issue,2/2/2024 13:30,Senior Agent,70
+T002,Resolve Ticket,2/3/2024 11:00,Senior Agent,100
+T002,Close Ticket,2/3/2024 11:20,Support Desk,10
+,,,,
+T003,Ticket Created,2/3/2024 10:15,Support Desk,20
+T003,Assign Agent,2/3/2024 10:30,Supervisor,15
+T003,Investigate Issue,2/3/2024 11:00,Agent C,50
+T003,Reject Ticket,2/3/2024 11:45,Supervisor,10
+,,,,
+T004,Ticket Created,2/4/2024 9:00,Support Desk,20
+T004,Assign Agent,2/4/2024 9:20,Supervisor,15
+T004,Investigate Issue,2/4/2024 10:30,Agent A,50
+T004,Resolve Ticket,2/4/2024 16:00,Agent A,80
+T004,Reopen Ticket,2/5/2024 9:30,Customer,0
+T004,Investigate Issue,2/5/2024 10:00,Agent A,50
+T004,Close Ticket,2/5/2024 12:15,Support Desk,10

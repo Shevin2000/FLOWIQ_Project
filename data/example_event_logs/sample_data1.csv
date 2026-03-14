@@ -1,0 +1,10 @@
+case:concept:name,concept:name,time:timestamp,org:resource
+C1,A_Create Application,2016-01-01 08:00:00+00:00,User_101
+C1,W_Validate Application,2016-01-01 12:00:00+00:00,User_112
+C1,O_Create Offer,2016-01-01 15:00:00+00:00,SYSTEM_AUTO
+C2,A_Create Application,2016-01-02 09:30:00+00:00,User_101
+C2,W_Validate Application,2016-01-02 13:00:00+00:00,User_112
+C2,O_Create Offer,2016-01-02 17:00:00+00:00,SYSTEM_AUTO
+C3,A_Create Application,2016-01-03 07:45:00+00:00,User_101
+C3,W_Validate Application,2016-01-03 11:30:00+00:00,User_113
+C3,O_Create Offer,2016-01-03 14:00:00+00:00,SYSTEM_AUTO

@@ -1,0 +1,36 @@
+case_id,activity,timestamp,resource,cost
+P001,Register Patient,1/5/2024 8:10,Reception,20
+P001,Initial Assessment,1/5/2024 8:30,Nurse,40
+P001,Doctor Consultation,1/5/2024 9:00,Doctor,120
+P001,Lab Test Ordered,1/5/2024 9:30,Doctor,30
+P001,Lab Sample Collection,1/5/2024 10:00,Lab,50
+P001,Lab Analysis,1/5/2024 12:00,Lab,150
+P001,Diagnosis Review,1/5/2024 14:00,Doctor,80
+P001,Medication Prescribed,1/5/2024 14:30,Doctor,60
+P001,Treatment Started,1/5/2024 15:00,Nurse,100
+P001,Daily Observation,1/6/2024 9:00,Nurse,80
+P001,Daily Observation,1/7/2024 9:00,Nurse,80
+P001,Final Doctor Review,1/8/2024 10:30,Doctor,120
+P001,Discharge Patient,1/8/2024 12:00,Admin,50
+P002,Register Patient,1/6/2024 7:45,Reception,20
+P002,Initial Assessment,1/6/2024 8:10,Nurse,40
+P002,Doctor Consultation,1/6/2024 8:45,Doctor,120
+P002,Emergency Imaging,1/6/2024 9:30,Radiology,300
+P002,Diagnosis Review,1/6/2024 11:30,Doctor,80
+P002,Surgery Scheduled,1/6/2024 14:00,Admin,50
+P002,Pre-Op Preparation,1/7/2024 7:30,Nurse,100
+P002,Surgery Performed,1/7/2024 9:00,Surgery Team,1500
+P002,Post-Op Recovery,1/7/2024 13:00,ICU,800
+P002,Daily Observation,1/8/2024 9:00,Nurse,80
+P002,Daily Observation,1/9/2024 9:00,Nurse,80
+P002,Final Doctor Review,1/10/2024 11:00,Doctor,120
+P002,Discharge Patient,1/10/2024 13:30,Admin,50
+P003,Register Patient,1/7/2024 9:20,Reception,20
+P003,Initial Assessment,1/7/2024 9:45,Nurse,40
+P003,Doctor Consultation,1/7/2024 10:30,Doctor,120
+P003,Lab Test Ordered,1/7/2024 11:00,Doctor,30
+P003,Lab Sample Collection,1/7/2024 11:30,Lab,50
+P003,Lab Analysis,1/7/2024 15:30,Lab,150
+P003,Diagnosis Review,1/7/2024 17:00,Doctor,80
+P003,Medication Prescribed,1/7/2024 17:20,Doctor,60
+P003,Patient Left Early,1/7/2024 18:00,Admin,0

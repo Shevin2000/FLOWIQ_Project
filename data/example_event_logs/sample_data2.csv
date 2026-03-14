@@ -1,0 +1,25 @@
+case_id,activity,timestamp,resource,cost
+C001,Receive Order,2024-01-01 08:10:00,Sales,50
+C001,Check Credit,2024-01-01 09:00:00,Finance,30
+C001,Approve Order,2024-01-01 10:30:00,Manager,40
+C001,Start Production,2024-01-02 08:00:00,Factory,200
+C001,Quality Check,2024-01-03 11:00:00,QA,60
+C001,Ship Order,2024-01-04 16:00:00,Logistics,120
+
+C002,Receive Order,2024-01-02 09:15:00,Sales,50
+C002,Check Credit,2024-01-02 10:20:00,Finance,30
+C002,Approve Order,2024-01-02 12:00:00,Manager,40
+C002,Start Production,2024-01-03 09:00:00,Factory,220
+C002,Quality Check,2024-01-04 14:30:00,QA,60
+C002,Rework,2024-01-05 10:00:00,Factory,100
+C002,Ship Order,2024-01-06 17:20:00,Logistics,120
+
+C003,Receive Order,2024-01-03 08:40:00,Sales,50
+C003,Check Credit,2024-01-03 09:30:00,Finance,30
+C003,Reject Order,2024-01-03 11:00:00,Manager,20
+
+C004,Receive Order,2024-01-04 10:00:00,Sales,50
+C004,Approve Order,2024-01-04 11:30:00,Manager,40
+C004,Start Production,2024-01-05 08:00:00,Factory,180
+C004,Quality Check,2024-01-06 13:00:00,QA,60
+C004,Ship Order,2024-01-07 15:45:00,Logistics,120

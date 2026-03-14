@@ -1,0 +1,31 @@
+FlowIQ_Project/
+├── data/
+│   ├── raw/                # Original BPI Challenge 2017 CSV/XES files
+│   └── processed/          # Cleaned, encoded, scaled datasets
+│
+├── models/
+│   ├── saved/              # Trained LSTM (.h5 / .keras)
+│   └── encoders/           # Activity & resource LabelEncoders
+│
+├── notebooks/
+│   ├── 01_eda_and_mining.ipynb
+│   │   └─ Process discovery, bottleneck analysis
+│   ├── 02_lstm_training.ipynb
+│   │   └─ Predictive LSTM model training & validation
+│   └── 03_prescriptive_test.ipynb
+│       └─ MILP optimization testing with PuLP
+│
+├── src/
+│   ├── __init__.py
+│   ├── preprocessing.py   # Log cleaning & sequence generation
+│   ├── predictor.py       # LSTM inference (next activity / time)
+│   └── optimizer.py       # Prescriptive optimization (MILP)
+│
+├── app.py                 # Streamlit / FastAPI entry point
+├── requirements.txt       # Project dependencies
+└── .gitignore             # Ignore cache & large data files
+
+
+
+Supabase db pw- ESxqyv2/&qy#Qfz
+
